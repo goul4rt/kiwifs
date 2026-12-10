@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.21.1](https://github.com/kiwifs/kiwifs/compare/v0.21.0...v0.21.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **api:** keep actors that contain | in changes, timeline, recent pages and velocity ([#633](https://github.com/kiwifs/kiwifs/issues/633)) ([51df680](https://github.com/kiwifs/kiwifs/commit/51df68014112f828a344ef8ce40f325f86ffc545))
+* **importer:** copy attachments in obsidian and markdown imports ([#632](https://github.com/kiwifs/kiwifs/issues/632)) ([39cecfd](https://github.com/kiwifs/kiwifs/commit/39cecfd9316c6b8defa50a0bdc6c24f84d9d0e76))
+* **importer:** skip symlinks and hidden entries when walking import folders ([#637](https://github.com/kiwifs/kiwifs/issues/637)) ([5615b50](https://github.com/kiwifs/kiwifs/commit/5615b5089eef6930a035e543bb234b21e7fe0be5))
+* **jsoncanvas:** reject null arrays and update payloads ([#634](https://github.com/kiwifs/kiwifs/issues/634)) ([466f2ba](https://github.com/kiwifs/kiwifs/commit/466f2baf9467db4123f5909a94a81c8810100928))
+
 ## [0.21.0](https://github.com/kiwifs/kiwifs/compare/v0.19.99...v0.21.0) (2026-12-08)
 
 
